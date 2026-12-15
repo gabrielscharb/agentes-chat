@@ -7,7 +7,7 @@ import { defineConfig } from "vite";
 export default defineConfig({
   plugins: [react()],
   // Tauri expects a fixed port in development and relative asset paths in the bundle.
-  server: { port: 1420, strictPort: true },
+  server: { host: "localhost", port: 1420, strictPort: true },
   clearScreen: false,
   base: "./",
   build: {
